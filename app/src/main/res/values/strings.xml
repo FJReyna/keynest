@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">KeyNest</string>
+    <string name="main_title">My passwords</string>
+    <string name="favorites">Favorites</string>
+    <string name="all_passwords">All passwords</string>
+    <string name="search">Search</string>
+</resources>
